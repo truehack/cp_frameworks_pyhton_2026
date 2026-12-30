@@ -1,0 +1,115 @@
+<View>
+  <Style>
+    kbd {
+      display: none !important;
+    }
+  </Style>
+
+  <Header value="Разметка токсичности"/>
+
+  <View style="padding: 12px; border: 1px solid #ddd; border-radius: 8px;">
+    <Header value="Исходный текст"/>
+    <Text name="text" value="$Text"/>
+  </View>
+
+  <Header value="1. Insult — Оскорбления"/>
+  <Choices name="Insult" toName="text" choice="single" showInLine="true">
+    <Choice value="0" hotkey=" "/>
+    <Choice value="1" hotkey=" "/>
+    <Choice value="2" hotkey=" "/>
+    <Choice value="3" hotkey=" "/>
+    <Choice value="4" hotkey=" "/>
+    <Choice value="5" hotkey=" "/>
+    <Choice value="6" hotkey=" "/>
+    <Choice value="7" hotkey=" "/>
+    <Choice value="8" hotkey=" "/>
+    <Choice value="9" hotkey=" "/>
+    <Choice value="10" hotkey=" "/>
+  </Choices>
+
+  <Header value="2. Sexual — Сексуальная тематика"/>
+  <Choices name="Sexual" toName="text" choice="single" showInLine="true">
+    <Choice value="0" hotkey=" "/>
+    <Choice value="1" hotkey=" "/>
+    <Choice value="2" hotkey=" "/>
+    <Choice value="3" hotkey=" "/>
+    <Choice value="4" hotkey=" "/>
+    <Choice value="5" hotkey=" "/>
+    <Choice value="6" hotkey=" "/>
+    <Choice value="7" hotkey=" "/>
+    <Choice value="8" hotkey=" "/>
+    <Choice value="9" hotkey=" "/>
+    <Choice value="10" hotkey=" "/>
+  </Choices>
+
+  <Header value="3. Threat — Угрозы"/>
+  <Choices name="Threat" toName="text" choice="single" showInLine="true">
+    <Choice value="0" hotkey=" "/>
+    <Choice value="1" hotkey=" "/>
+    <Choice value="2" hotkey=" "/>
+    <Choice value="3" hotkey=" "/>
+    <Choice value="4" hotkey=" "/>
+    <Choice value="5" hotkey=" "/>
+    <Choice value="6" hotkey=" "/>
+    <Choice value="7" hotkey=" "/>
+    <Choice value="8" hotkey=" "/>
+    <Choice value="9" hotkey=" "/>
+    <Choice value="10" hotkey=" "/>
+  </Choices>
+
+  <Header value="4. Hate — Язык ненависти"/>
+  <Choices name="Hate" toName="text" choice="single" showInLine="true">
+    <Choice value="0" hotkey=" "/>
+    <Choice value="1" hotkey=" "/>
+    <Choice value="2" hotkey=" "/>
+    <Choice value="3" hotkey=" "/>
+    <Choice value="4" hotkey=" "/>
+    <Choice value="5" hotkey=" "/>
+    <Choice value="6" hotkey=" "/>
+    <Choice value="7" hotkey=" "/>
+    <Choice value="8" hotkey=" "/>
+    <Choice value="9" hotkey=" "/>
+    <Choice value="10" hotkey=" "/>
+  </Choices>
+
+  <Header value="5. Score — Общая токсичность"/>
+  <Choices name="Score" toName="text" choice="single" showInLine="true">
+    <Choice value="0" hotkey=" "/>
+    <Choice value="1" hotkey=" "/>
+    <Choice value="2" hotkey=" "/>
+    <Choice value="3" hotkey=" "/>
+    <Choice value="4" hotkey=" "/>
+    <Choice value="5" hotkey=" "/>
+    <Choice value="6" hotkey=" "/>
+    <Choice value="7" hotkey=" "/>
+    <Choice value="8" hotkey=" "/>
+    <Choice value="9" hotkey=" "/>
+    <Choice value="10" hotkey=" "/>
+  </Choices>
+
+</View>
+
+
+________
+
+
+
+<View>
+  <Header value="Прослушайте аудио и запишите все произнесённые слова"/>
+
+  <Audio
+    name="audio"
+    value="$audio"
+    zoom="true"
+  />
+
+  <Header value="Транскрипция"/>
+
+  <TextArea
+    name="transcription"
+    toName="audio"
+    rows="5"
+    editable="true"
+    placeholder="Введите все услышанные слова..."
+  />
+</View>
